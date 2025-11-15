@@ -1,1 +1,12 @@
+result = 36**17 + 6**66 - 216
+base6_result = ""
+n = result
+while n > 0:
+    base6_result = str(n % 6) + base6_result
+    n //= 6
+count_5 = base6_result.count('5')
 
+print(f"Количество цифр '5' в шестеричной записи: {count_5}")
+print(f"Длина шестеричной записи: {len(base6_result)}")
+print(f"Первые 20 цифр: {base6_result[:20]}")
+print(f"Последние 20 цифр: {base6_result[-20:]}")
